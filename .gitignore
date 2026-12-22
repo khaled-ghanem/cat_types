@@ -1,0 +1,13 @@
+# Row-level data stays local
+/Data.xlsx
+/results/encoded_features.xlsx
+~$*.xlsx
+
+# Local environments and run artifacts
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/results/cache/
+catboost_info/

@@ -1,0 +1,166 @@
+{
+  "T1": {
+    "CatBoost": {
+      "iterations": 200,
+      "depth": 5,
+      "learning_rate": 0.019721610970574007,
+      "l2_leaf_reg": 3.2676417657817622
+    },
+    "SVM": {
+      "C": 14.3576718042876,
+      "gamma": 0.01649326426137229
+    },
+    "RF": {
+      "n_estimators": 350,
+      "max_depth": 5,
+      "min_samples_leaf": 6,
+      "max_features": 0.3241215409002405
+    },
+    "XGBoost": {
+      "n_estimators": 300,
+      "max_depth": 5,
+      "learning_rate": 0.025676148396813023,
+      "subsample": 0.9451259326637531,
+      "colsample_bytree": 0.5593956391026362,
+      "min_child_weight": 3.319967241751251,
+      "reg_lambda": 0.04016658883118531
+    },
+    "LightGBM": {
+      "n_estimators": 275,
+      "max_depth": 5,
+      "num_leaves": 4,
+      "learning_rate": 0.2708160864249968,
+      "min_child_samples": 34,
+      "subsample": 0.6849356442713105,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.5909124836035503,
+      "reg_lambda": 0.00541524411940254
+    },
+    "LR": {
+      "C": 0.014260044390422761
+    }
+  },
+  "T2": {
+    "CatBoost": {
+      "iterations": 250,
+      "depth": 4,
+      "learning_rate": 0.017488618425519332,
+      "l2_leaf_reg": 2.691913661057902
+    },
+    "SVM": {
+      "C": 16.567202684820646,
+      "gamma": 0.01504383897839578
+    },
+    "RF": {
+      "n_estimators": 350,
+      "max_depth": 4,
+      "min_samples_leaf": 1,
+      "max_features": 0.3955819093504737
+    },
+    "XGBoost": {
+      "n_estimators": 275,
+      "max_depth": 4,
+      "learning_rate": 0.02439968526010458,
+      "subsample": 0.8286211187621699,
+      "colsample_bytree": 0.6476848162146186,
+      "min_child_weight": 0.5903837935995089,
+      "reg_lambda": 0.10982675970839294
+    },
+    "LightGBM": {
+      "n_estimators": 275,
+      "max_depth": 5,
+      "num_leaves": 23,
+      "learning_rate": 0.14884475883952594,
+      "min_child_samples": 24,
+      "subsample": 0.8713550633087507,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.5037255828700887,
+      "reg_lambda": 0.03721120144546223
+    },
+    "LR": {
+      "C": 21.42302175774105
+    }
+  },
+  "T3": {
+    "CatBoost": {
+      "iterations": 50,
+      "depth": 5,
+      "learning_rate": 0.05081750619916516,
+      "l2_leaf_reg": 3.4294874665159947
+    },
+    "SVM": {
+      "C": 3.2401997265097613,
+      "gamma": 0.029911556947465272
+    },
+    "RF": {
+      "n_estimators": 250,
+      "max_depth": 8,
+      "min_samples_leaf": 10,
+      "max_features": 0.9163446554897465
+    },
+    "XGBoost": {
+      "n_estimators": 275,
+      "max_depth": 5,
+      "learning_rate": 0.021037839218705976,
+      "subsample": 0.6391388866057179,
+      "colsample_bytree": 0.5618521664657733,
+      "min_child_weight": 7.228092819429957,
+      "reg_lambda": 0.011671676761380213
+    },
+    "LightGBM": {
+      "n_estimators": 225,
+      "max_depth": 5,
+      "num_leaves": 7,
+      "learning_rate": 0.01484092509064853,
+      "min_child_samples": 12,
+      "subsample": 0.8038623865676966,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.7155945775065433,
+      "reg_lambda": 1.5723937981521081
+    },
+    "LR": {
+      "C": 0.05326206592243987
+    }
+  },
+  "T2P": {
+    "CatBoost": {
+      "iterations": 100,
+      "depth": 4,
+      "learning_rate": 0.28591243628057794,
+      "l2_leaf_reg": 7.145613477353709
+    },
+    "SVM": {
+      "C": 15.987856609563027,
+      "gamma": 0.007138999235209117
+    },
+    "RF": {
+      "n_estimators": 100,
+      "max_depth": 10,
+      "min_samples_leaf": 3,
+      "max_features": 0.8116058804023236
+    },
+    "XGBoost": {
+      "n_estimators": 375,
+      "max_depth": 6,
+      "learning_rate": 0.013973625357923165,
+      "subsample": 0.88671017533284,
+      "colsample_bytree": 0.9930901082374808,
+      "min_child_weight": 2.2294419908660568,
+      "reg_lambda": 0.40869963553056116
+    },
+    "LightGBM": {
+      "n_estimators": 200,
+      "max_depth": 3,
+      "num_leaves": 25,
+      "learning_rate": 0.06385102553124555,
+      "min_child_samples": 9,
+      "subsample": 0.9275428063256996,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.8661204179889703,
+      "reg_lambda": 0.01834696951392378
+    },
+    "LR": {
+      "C": 5.939176216656698
+    }
+  }
+}

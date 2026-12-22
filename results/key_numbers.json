@@ -1,0 +1,745 @@
+{
+  "settings": {
+    "seed": 42,
+    "n_trials": 50,
+    "outer": 5,
+    "inner": 5,
+    "n_boot": 1000
+  },
+  "T1": {
+    "n": 489,
+    "n_pos": 196,
+    "cv_best": {
+      "model": "LightGBM",
+      "fs": "Backward",
+      "inner_cv_auc": 0.7829,
+      "accuracy": [
+        0.7055,
+        0.6646,
+        0.7485
+      ],
+      "balanced_accuracy": [
+        0.6884,
+        0.6478,
+        0.7316
+      ],
+      "roc_auc": [
+        0.7054,
+        0.6542,
+        0.7581
+      ],
+      "pr_auc": [
+        0.652,
+        0.5862,
+        0.7202
+      ],
+      "precision": [
+        0.6413,
+        0.5691,
+        0.709
+      ],
+      "recall": [
+        0.602,
+        0.5348,
+        0.672
+      ],
+      "specificity": [
+        0.7747,
+        0.7251,
+        0.8209
+      ],
+      "f1": [
+        0.6211,
+        0.5658,
+        0.6749
+      ],
+      "mcc": [
+        0.3812,
+        0.2983,
+        0.4675
+      ],
+      "brier": [
+        0.218,
+        0.1948,
+        0.24
+      ]
+    },
+    "nested_procedure": {
+      "accuracy": [
+        0.7076,
+        0.6667,
+        0.7464
+      ],
+      "balanced_accuracy": [
+        0.6918,
+        0.6513,
+        0.7318
+      ],
+      "roc_auc": [
+        0.717,
+        0.6677,
+        0.7647
+      ],
+      "pr_auc": [
+        0.649,
+        0.5814,
+        0.7169
+      ],
+      "precision": [
+        0.6417,
+        0.5721,
+        0.7077
+      ],
+      "recall": [
+        0.6122,
+        0.5435,
+        0.6776
+      ],
+      "specificity": [
+        0.7713,
+        0.7224,
+        0.8188
+      ],
+      "f1": [
+        0.6266,
+        0.5691,
+        0.6773
+      ],
+      "mcc": [
+        0.3868,
+        0.3029,
+        0.4658
+      ],
+      "brier": [
+        0.2122,
+        0.1907,
+        0.2324
+      ]
+    },
+    "procedure_picks": [
+      "RF + Forward",
+      "LightGBM + Backward",
+      "LightGBM + Backward",
+      "CatBoost + Backward",
+      "CatBoost + Backward"
+    ],
+    "final_features": [
+      "Breed_Friesian",
+      "Breed_Egyptian_buffalo",
+      "Age_5_9y",
+      "Location_Sharkia",
+      "Season_Autumn",
+      "Season_Spring",
+      "Season_Summer",
+      "Farm_machine_milking",
+      "Hygiene_bad",
+      "Feeding_bad",
+      "Milking_day_3",
+      "Parity_ge4"
+    ],
+    "outer_auc_range_30": [
+      0.6906,
+      0.7369
+    ],
+    "calibration": {
+      "citl": -0.3264,
+      "slope": 0.4773,
+      "brier": 0.218,
+      "brier_null": 0.2402
+    },
+    "top_selected": {
+      "Age_5_9y": 0.967,
+      "Season_Winter": 0.96,
+      "Hygiene_bad": 0.953,
+      "Breed_Friesian": 0.947,
+      "Parity_ge4": 0.787
+    }
+  },
+  "T2": {
+    "n": 254,
+    "n_pos": 58,
+    "cv_best": {
+      "model": "CatBoost",
+      "fs": "Backward",
+      "inner_cv_auc": 0.8153,
+      "accuracy": [
+        0.6772,
+        0.6181,
+        0.7323
+      ],
+      "balanced_accuracy": [
+        0.633,
+        0.5605,
+        0.7029
+      ],
+      "roc_auc": [
+        0.6921,
+        0.6083,
+        0.7671
+      ],
+      "pr_auc": [
+        0.4699,
+        0.3472,
+        0.5877
+      ],
+      "precision": [
+        0.3636,
+        0.2613,
+        0.4651
+      ],
+      "recall": [
+        0.5517,
+        0.413,
+        0.6769
+      ],
+      "specificity": [
+        0.7143,
+        0.6476,
+        0.7747
+      ],
+      "f1": [
+        0.4384,
+        0.3255,
+        0.5357
+      ],
+      "mcc": [
+        0.2347,
+        0.1064,
+        0.3621
+      ],
+      "brier": [
+        0.2109,
+        0.1843,
+        0.2417
+      ]
+    },
+    "nested_procedure": {
+      "accuracy": [
+        0.7087,
+        0.6496,
+        0.7599
+      ],
+      "balanced_accuracy": [
+        0.6656,
+        0.5915,
+        0.734
+      ],
+      "roc_auc": [
+        0.7149,
+        0.6304,
+        0.7911
+      ],
+      "pr_auc": [
+        0.5234,
+        0.3986,
+        0.6349
+      ],
+      "precision": [
+        0.4048,
+        0.2985,
+        0.5116
+      ],
+      "recall": [
+        0.5862,
+        0.4524,
+        0.7084
+      ],
+      "specificity": [
+        0.7449,
+        0.6806,
+        0.8021
+      ],
+      "f1": [
+        0.4789,
+        0.3636,
+        0.5756
+      ],
+      "mcc": [
+        0.2954,
+        0.1601,
+        0.4202
+      ],
+      "brier": [
+        0.197,
+        0.168,
+        0.2292
+      ]
+    },
+    "procedure_picks": [
+      "XGBoost + Backward",
+      "LightGBM + Backward",
+      "LightGBM + Backward",
+      "CatBoost + Backward",
+      "CatBoost + Backward"
+    ],
+    "final_features": [
+      "Breed_Native",
+      "Breed_Mixed_native",
+      "Breed_Simmental",
+      "Breed_Moblih",
+      "Location_Sharkia",
+      "Season_Summer",
+      "Season_Winter",
+      "Hygiene_bad",
+      "Feeding_bad",
+      "Cattle_farm_ge300"
+    ],
+    "outer_auc_range_30": [
+      0.5418,
+      0.7303
+    ],
+    "calibration": {
+      "citl": -1.1056,
+      "slope": 0.4663,
+      "brier": 0.2109,
+      "brier_null": 0.1762
+    },
+    "top_selected": {
+      "Cattle_farm_ge300": 0.947,
+      "Breed_Friesian": 0.84,
+      "Breed_Egyptian_buffalo": 0.74,
+      "Season_Autumn": 0.707,
+      "Parity_ge4": 0.68
+    }
+  },
+  "T3": {
+    "n": 351,
+    "n_pos": 58,
+    "cv_best": {
+      "model": "CatBoost",
+      "fs": "Backward",
+      "inner_cv_auc": 0.8014,
+      "accuracy": [
+        0.7436,
+        0.698,
+        0.7892
+      ],
+      "balanced_accuracy": [
+        0.7012,
+        0.6333,
+        0.7666
+      ],
+      "roc_auc": [
+        0.7042,
+        0.6119,
+        0.7882
+      ],
+      "pr_auc": [
+        0.3698,
+        0.2688,
+        0.5122
+      ],
+      "precision": [
+        0.3491,
+        0.2596,
+        0.4412
+      ],
+      "recall": [
+        0.6379,
+        0.515,
+        0.7606
+      ],
+      "specificity": [
+        0.7645,
+        0.7167,
+        0.8114
+      ],
+      "f1": [
+        0.4512,
+        0.3537,
+        0.5455
+      ],
+      "mcc": [
+        0.3255,
+        0.2163,
+        0.4338
+      ],
+      "brier": [
+        0.1861,
+        0.1656,
+        0.2073
+      ]
+    },
+    "nested_procedure": {
+      "accuracy": [
+        0.7892,
+        0.7492,
+        0.832
+      ],
+      "balanced_accuracy": [
+        0.6041,
+        0.5393,
+        0.6699
+      ],
+      "roc_auc": [
+        0.6612,
+        0.5776,
+        0.7363
+      ],
+      "pr_auc": [
+        0.3129,
+        0.2228,
+        0.4477
+      ],
+      "precision": [
+        0.3519,
+        0.2264,
+        0.4815
+      ],
+      "recall": [
+        0.3276,
+        0.2096,
+        0.4516
+      ],
+      "specificity": [
+        0.8805,
+        0.8438,
+        0.9178
+      ],
+      "f1": [
+        0.3393,
+        0.2222,
+        0.4511
+      ],
+      "mcc": [
+        0.2142,
+        0.0836,
+        0.3424
+      ],
+      "brier": [
+        0.1608,
+        0.137,
+        0.1836
+      ]
+    },
+    "procedure_picks": [
+      "SVM + Forward",
+      "CatBoost + Backward",
+      "CatBoost + Backward",
+      "SVM + Backward",
+      "CatBoost + Backward"
+    ],
+    "final_features": [
+      "Breed_Friesian",
+      "Breed_Native",
+      "Breed_Egyptian_buffalo",
+      "Season_Spring",
+      "Season_Summer",
+      "Season_Winter",
+      "Hygiene_bad",
+      "Milking_day_3",
+      "Parity_ge4",
+      "Cattle_farm_ge300"
+    ],
+    "outer_auc_range_30": [
+      0.6722,
+      0.7529
+    ],
+    "calibration": {
+      "citl": -1.4671,
+      "slope": 0.7362,
+      "brier": 0.1861,
+      "brier_null": 0.1379
+    },
+    "top_selected": {
+      "Cattle_farm_ge300": 1.0,
+      "Season_Winter": 0.96,
+      "Hygiene_bad": 0.913,
+      "Breed_Egyptian_buffalo": 0.693,
+      "Milking_day_3": 0.687
+    }
+  },
+  "T2P": {
+    "n": 254,
+    "n_pos": 58,
+    "cv_best": {
+      "model": "XGBoost",
+      "fs": "Backward",
+      "inner_cv_auc": 0.8868,
+      "accuracy": [
+        0.7559,
+        0.7008,
+        0.8071
+      ],
+      "balanced_accuracy": [
+        0.7326,
+        0.6613,
+        0.791
+      ],
+      "roc_auc": [
+        0.8092,
+        0.7378,
+        0.8696
+      ],
+      "pr_auc": [
+        0.5784,
+        0.4481,
+        0.7023
+      ],
+      "precision": [
+        0.4762,
+        0.3659,
+        0.5732
+      ],
+      "recall": [
+        0.6897,
+        0.5714,
+        0.7972
+      ],
+      "specificity": [
+        0.7755,
+        0.7171,
+        0.8359
+      ],
+      "f1": [
+        0.5634,
+        0.4602,
+        0.6512
+      ],
+      "mcc": [
+        0.415,
+        0.2877,
+        0.5266
+      ],
+      "brier": [
+        0.1663,
+        0.1365,
+        0.1987
+      ]
+    },
+    "nested_procedure": {
+      "accuracy": [
+        0.7323,
+        0.6732,
+        0.7874
+      ],
+      "balanced_accuracy": [
+        0.7051,
+        0.6313,
+        0.7702
+      ],
+      "roc_auc": [
+        0.7996,
+        0.7281,
+        0.8606
+      ],
+      "pr_auc": [
+        0.5893,
+        0.4655,
+        0.7133
+      ],
+      "precision": [
+        0.4419,
+        0.3333,
+        0.5422
+      ],
+      "recall": [
+        0.6552,
+        0.5345,
+        0.7743
+      ],
+      "specificity": [
+        0.7551,
+        0.6919,
+        0.8137
+      ],
+      "f1": [
+        0.5278,
+        0.4203,
+        0.6125
+      ],
+      "mcc": [
+        0.3639,
+        0.2344,
+        0.4752
+      ],
+      "brier": [
+        0.1739,
+        0.1424,
+        0.2074
+      ]
+    },
+    "procedure_picks": [
+      "LightGBM + Forward",
+      "CatBoost + RFE",
+      "CatBoost + Forward",
+      "CatBoost + Forward",
+      "XGBoost + Backward"
+    ],
+    "final_features": [
+      "Breed_Friesian",
+      "Breed_Native",
+      "Breed_Egyptian_buffalo",
+      "Season_Winter",
+      "Hygiene_bad",
+      "Milking_day_3",
+      "Parity_ge4",
+      "Cattle_farm_ge300",
+      "Path_Corynebacterium",
+      "Path_Staphylococci",
+      "Path_CNS",
+      "Path_Mycoplasma_bovis",
+      "Path_E_coli",
+      "Path_Pseudomonas",
+      "Path_Klebsiella"
+    ],
+    "outer_auc_range_30": [
+      0.7013,
+      0.8402
+    ],
+    "calibration": {},
+    "top_selected": {
+      "Path_Mycoplasma_bovis": 0.987,
+      "Cattle_farm_ge300": 0.987,
+      "Path_Pseudomonas": 0.973,
+      "Breed_Egyptian_buffalo": 0.74,
+      "Path_Corynebacterium": 0.733
+    }
+  },
+  "grouped_cv": [
+    {
+      "task": "T1",
+      "combo": "LightGBM + Backward",
+      "design": "standard",
+      "auc": 0.7054,
+      "lo": 0.6109,
+      "hi": 0.7714,
+      "balanced_accuracy": 0.6884,
+      "mcc": 0.3812,
+      "pct_test_profiles_seen": 89.1605
+    },
+    {
+      "task": "T1",
+      "combo": "LightGBM + Backward",
+      "design": "grouped",
+      "auc": 0.6019,
+      "lo": 0.5066,
+      "hi": 0.6655,
+      "balanced_accuracy": 0.5489,
+      "mcc": 0.1058,
+      "pct_test_profiles_seen": 89.1605
+    },
+    {
+      "task": "T1",
+      "combo": "LR, all features",
+      "design": "standard",
+      "auc": 0.7083,
+      "lo": 0.6302,
+      "hi": 0.7644,
+      "balanced_accuracy": 0.6976,
+      "mcc": 0.3879,
+      "pct_test_profiles_seen": 89.1605
+    },
+    {
+      "task": "T1",
+      "combo": "LR, all features",
+      "design": "grouped",
+      "auc": 0.6588,
+      "lo": 0.5805,
+      "hi": 0.7173,
+      "balanced_accuracy": 0.604,
+      "mcc": 0.2047,
+      "pct_test_profiles_seen": 89.1605
+    },
+    {
+      "task": "T2",
+      "combo": "CatBoost + Backward",
+      "design": "standard",
+      "auc": 0.6921,
+      "lo": 0.5727,
+      "hi": 0.7903,
+      "balanced_accuracy": 0.633,
+      "mcc": 0.2347,
+      "pct_test_profiles_seen": 82.6745
+    },
+    {
+      "task": "T2",
+      "combo": "CatBoost + Backward",
+      "design": "grouped",
+      "auc": 0.6183,
+      "lo": 0.5225,
+      "hi": 0.7132,
+      "balanced_accuracy": 0.573,
+      "mcc": 0.127,
+      "pct_test_profiles_seen": 82.6745
+    },
+    {
+      "task": "T2",
+      "combo": "LR, all features",
+      "design": "standard",
+      "auc": 0.6165,
+      "lo": 0.507,
+      "hi": 0.7054,
+      "balanced_accuracy": 0.6034,
+      "mcc": 0.1765,
+      "pct_test_profiles_seen": 82.6745
+    },
+    {
+      "task": "T2",
+      "combo": "LR, all features",
+      "design": "grouped",
+      "auc": 0.5594,
+      "lo": 0.4477,
+      "hi": 0.6605,
+      "balanced_accuracy": 0.5494,
+      "mcc": 0.0836,
+      "pct_test_profiles_seen": 82.6745
+    },
+    {
+      "task": "T3",
+      "combo": "CatBoost + Backward",
+      "design": "standard",
+      "auc": 0.7042,
+      "lo": 0.6095,
+      "hi": 0.7816,
+      "balanced_accuracy": 0.7012,
+      "mcc": 0.3255,
+      "pct_test_profiles_seen": 84.8893
+    },
+    {
+      "task": "T3",
+      "combo": "CatBoost + Backward",
+      "design": "grouped",
+      "auc": 0.6981,
+      "lo": 0.6048,
+      "hi": 0.7753,
+      "balanced_accuracy": 0.6444,
+      "mcc": 0.2355,
+      "pct_test_profiles_seen": 84.8893
+    },
+    {
+      "task": "T3",
+      "combo": "LR, all features",
+      "design": "standard",
+      "auc": 0.6807,
+      "lo": 0.5885,
+      "hi": 0.7603,
+      "balanced_accuracy": 0.6855,
+      "mcc": 0.3144,
+      "pct_test_profiles_seen": 84.8893
+    },
+    {
+      "task": "T3",
+      "combo": "LR, all features",
+      "design": "grouped",
+      "auc": 0.6129,
+      "lo": 0.5022,
+      "hi": 0.701,
+      "balanced_accuracy": 0.6123,
+      "mcc": 0.1692,
+      "pct_test_profiles_seen": 84.8893
+    }
+  ],
+  "T2P_vs_T2": {
+    "auc_base": 0.6921,
+    "auc_path": 0.8092,
+    "delta": 0.1171,
+    "z": 2.4875,
+    "p": 0.0129,
+    "proc_auc_path": [
+      0.7996,
+      0.7281,
+      0.8606
+    ]
+  }
+}
